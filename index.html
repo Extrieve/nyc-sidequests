@@ -2,7 +2,7 @@
 *{box-sizing:border-box}body{margin:0;background:#0d1020;color:#f9f8ff;font:16px/1.5 system-ui,sans-serif;--y:#ffcf55;--line:#323750;--dim:#b6b9d1}button,input,select,a{font:inherit;color:inherit}button,a,select{cursor:pointer}button,a{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:14px;font-weight:650}button,input,select,a{border:1px solid var(--line);background:#191d34;border-radius:10px;min-height:42px;padding:9px 14px}button:hover,a:hover,select:hover,article:hover{border-color:#9797c9}svg{width:19px;height:19px;flex:none;vertical-align:middle}main,header{width:min(1180px,93%);margin:auto}header,.row,.wrap,nav,.bar{display:flex;gap:10px;align-items:center}.wrap{flex-wrap:wrap}header{height:78px;justify-content:space-between}.brand{font-size:21px;letter-spacing:-1px;font-weight:850}.brand svg{color:var(--y);width:33px;height:33px}nav button,.flat{background:none;border-color:transparent;color:var(--dim)}nav button.on{color:var(--y);background:#ffce5514}#banner{position:relative;isolation:isolate;border-radius:18px;overflow:hidden;background:#222044;border:1px solid #4b4375;padding:36px 4%;min-height:282px;display:flex;justify-content:center;flex-direction:column}canvas{image-rendering:pixelated;width:100%;display:block}#city{position:absolute;inset:0;height:100%;z-index:-1}#title{width:min(560px,56%);margin:17px 0 8px;filter:drop-shadow(0 4px #341d44)}.mono,small{font:bold 13px/1.5 monospace;letter-spacing:1px;color:#83ebd5}.gold,button.active{background:var(--y);color:#171628;border-color:var(--y)}.gold{box-shadow:0 3px #b36a30}#banner p{margin:4px 0 23px;color:#f0ecff}#weather{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:#171b30;margin:16px 0 28px}#weather select{background:#262a45;font-size:14px;font-weight:bold}#weather button{margin-left:auto}#weather svg{color:var(--y)}h2,h3,p{margin:0}h2{font-size:26px;letter-spacing:-.8px}h3{font-size:19px;line-height:1.23}p{color:var(--dim)}.bar{justify-content:space-between;flex-wrap:wrap;margin:18px 0}select{appearance:none;background:#191d34 url("data:image/svg+xml,%3Csvg viewBox='0 0 12 8' width='12' height='8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m1 1 5 5 5-5' stroke='white' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:32px;font-size:14px}input{min-width:0;font-size:16px}#chips{display:flex;overflow:auto;gap:8px;padding:2px 1px 15px;scrollbar-width:thin}#chips button{white-space:nowrap;min-height:36px;padding:7px 14px;border-radius:24px}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article,.panel{border:1px solid var(--line);border-radius:14px;background:#191d33;overflow:hidden;position:relative}article{cursor:pointer}article canvas{height:145px;object-fit:cover}section,.panel{padding:18px}.save,.badge{position:absolute;top:12px;background:#0b0c21ec;border:1px solid #ffffff40}.save{right:12px;min-height:36px;padding:8px}.badge{left:12px;padding:4px 9px;border-radius:7px;font:bold 13px/1.6 monospace;color:#ffe091}.sub{font-size:14px;color:var(--dim);margin:7px 0}.sub svg{width:15px}.small{font-size:13px;color:var(--dim)}.accent{color:var(--y)}dialog{color:white;border:1px solid #565d82;background:#15182d;border-radius:16px;padding:0;width:min(540px,94%);max-height:89dvh}dialog::backdrop{background:#05071ac9}dialog section{padding:22px}dialog p,.panel p{margin:12px 0}dialog .bar{margin:12px 0}.near{width:100%;justify-content:space-between;text-align:left;margin:4px 0}footer{color:var(--dim);font-size:13px;margin:40px 0}footer a{font-size:inherit;padding:0;min-height:0;background:none;border:none;text-decoration:underline}#tools>*{max-width:100%}.score{font:bold 34px monospace;color:var(--y)}.panel{margin:14px 0}.rank{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.rank input{width:100%}.rank .panel{padding:12px}.selected{color:#87edda;border-color:#87edda}#msg{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#f9e8a4;color:#15182d;padding:12px;border-radius:10px;z-index:10}button:disabled{opacity:.6}
 @media(max-width:950px){#grid{grid-template-columns:1fr 1fr}#weather{flex-wrap:wrap}header{height:auto;flex-wrap:wrap;padding:12px 0}#banner p{max-width:50%}#city{object-fit:cover;object-position:60%}#title{width:65%}nav{gap:2px}nav button{padding:8px}}
 @media(max-width:700px){nav{order:3;width:100%;justify-content:space-between}nav button{flex:1;font-size:14px;padding:8px 4px}#grid{grid-template-columns:1fr;gap:14px}#banner{padding:20px 16px 140px;min-height:0;background:linear-gradient(#181737,#34306d)}#city{height:170px;top:auto;object-position:right;mask-image:linear-gradient(transparent,black 36%)}#title{width:100%;margin:12px 0 6px}#banner p{font-size:14px;max-width:none;margin-bottom:14px}#banner button{padding:9px 11px}#weather{gap:8px;padding:12px;margin-bottom:15px}#weather .forecast{width:100%;order:3}#weather button{padding:7px;font-size:13px}#tools{display:grid;grid-template-columns:1fr 1fr;width:100%}#tools input{grid-column:span 2;width:100%}article canvas{height:auto;max-height:175px}.rank .panel{padding:7px}.rank input{padding:6px}h2{font-size:23px}.bar{margin:12px 0}.brand{font-size:19px}#weather select{padding-left:8px}.mono{font-size:12px}}
-</style><body><header><div class="brand row" id="logo"></div><nav></nav><button id="saved" onclick="go(3)"></button></header><main><div id="banner"><canvas id="city"></canvas><div class="mono">DEC 19, 2026 – JAN 4, 2027</div><h1 style="margin:0" aria-label="NYC Sidequests"><canvas id="title"></canvas></h1><p>Neighborhood finds. Three players. Bragging rights.</p><div class="row"><button class="gold" id="loc" onclick="locate()">Near me</button><button id="roll" onclick="randomPick()">Surprise me</button></div></div><div id="weather"></div><div id="content"></div><footer>NYC local dates · Progress stays in this browser. Distances are straight-line estimates. Check holiday hours and ticket availability before heading out. Free means free to enter. $ = casual, $$ = higher spend.<br>Forecasts by <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=40.75&lon=-73.98" target="_blank">Check NWS forecast</a></footer></main><dialog></dialog><div id="msg" hidden></div><script>const areas=['Chinatown','Midtown','Village','Brooklyn','Uptown','Downtown','Queens','Chelsea','Bronx']
+</style><body><header><div class="brand row" id="logo"></div><nav></nav><button id="saved" onclick="go(3)"></button></header><main><div id="banner"><canvas id="city"></canvas><div class="mono">DEC 19, 2026 – JAN 4, 2027</div><h1 style="margin:0" aria-label="NYC Sidequests"><canvas id="title"></canvas></h1><p>Neighborhood finds. Three players. Bragging rights.</p><div class="row"><button class="gold" id="loc" onclick="locate()">Near me</button><button id="roll" onclick="randomPick()">Surprise me</button></div></div><div id="weather"></div><div id="content"></div><footer>NYC local dates · Use a private team link for shared scores. Distances are straight-line estimates. Check holiday hours and ticket availability before heading out. Free means free to enter. $ = casual, $$ = higher spend.<br>Forecasts by <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=40.75&lon=-73.98" target="_blank">Check NWS forecast</a></footer></main><dialog></dialog><div id="msg" hidden></div><script>const areas=['Chinatown','Midtown','Village','Brooklyn','Uptown','Downtown','Queens','Chelsea','Bronx']
 const raw=`Chinatown Fair|0|Arcade|8 Mott St|7137,739|$|45|Pick a rhythm game and a racing game. Give each other one practice round first.|0
 Bryant Park Winter Village|1|Holiday|Bryant Park|7536,9837|Free|60|Walk the gift stalls and compare hot chocolate. Skating requires a separate reservation and rental skates cost extra.|1|0-15|https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park
 Mei Lai Wah|0|Food|64 Bayard St|7157,986|$|15|Split a pineapple BBQ pork bun while the topping is still crisp.|2
@@ -163,7 +163,7 @@ const tasks=[
 ['Pierogi to pastry',54,2,'Give each sibling a different prompt: best texture, best value or biggest surprise. Try two snacks and predict everyone’s winner before revealing the votes.',3],
 ['One color, three worlds',51,5,'Pick a watch dial color. Spot that shade again in a pastry shop and on a street mural. First person with all three wins. Ask before photographing in shops.',4],
 ['Home turf tournament',null,0,'One round each of Roblox, Tekken and a paper fashion design sprint. The expert teaches everyone for five minutes first. Most rounds won takes the trophy.',5]]
-function persist(){localStorage.setItem('partyNY26',JSON.stringify(state))}
+function persist(){let old=JSON.parse(localStorage.getItem('partyNY26')||'null')||{names:defaults,log:[]};localStorage.setItem('partyNY26',JSON.stringify(team?{...old,done:state.done,saved:state.saved}:state))}
 function note(s){let m=$('#msg');m.innerText=s;m.hidden=false;clearTimeout(toast);toast=setTimeout(()=>m.hidden=true,3300)}
 function nav(){$('nav').innerHTML=['Explore','Challenges','Scoreboard'].map((x,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="go('+i+')">'+ico(['pin','cup','score'][i])+x+'</button>').join('');$('#saved').innerHTML=ico('save',tab===3)+'Saved '+state.saved.length}
 function go(i){tab=i;area=cat=q='';pos=null;inside=only=false;render();scrollTo(0,0)}
@@ -196,10 +196,102 @@ modal('<small>'+s.cat.toUpperCase()+' · '+s.area+'</small><h2 style="margin-rig
 
 </script><script>function challengeList(){C.innerHTML='<div class="bar"><h2>Sibling challenges</h2><button class="gold" onclick="challenge(Math.floor(Math.random()*tasks.length))">'+ico('dice')+'Draw a challenge</button></div><p>Pick a game, play it together, then award the points. Replay any round.</p><br><div id="grid">'+tasks.map(([n,i,k,r,v],j)=>'<article onclick="challenge('+j+')"><canvas></canvas><span class="badge">'+v+' PTS</span><section><h3><button style="all:inherit;cursor:pointer">'+n+'</button></h3><div class="sub">'+(i===null?'Play anywhere':spots[i].name)+' · '+state.log.filter(x=>x.j===j).length+' played</div><p>'+r+'</p></section></article>').join('')+'</div>';document.querySelectorAll('article canvas').forEach((c,j)=>paint(c,tasks[j][2]))}
 function challenge(j){let [n,i,k,r,v]=tasks[j];modal('<small>'+v+' POINTS</small><h2>'+n+'</h2><p>'+r+'</p>'+(i===null?'':'<button onclick="detail('+i+')">'+ico('pin')+spots[i].name+'</button>')+'<div class="panel"><h3>Who scored?</h3><p class="sub">Select one or more players. Each gets '+v+' points.</p><div class="wrap">'+state.names.map((x,p)=>'<button data-p="'+p+'" aria-pressed="false" onclick="this.setAttribute(\'aria-pressed\',this.classList.toggle(\'selected\'))">'+esc(x)+'</button>').join('')+'</div><br><button class="gold" onclick="award('+j+')">Record round</button><p id="warn"></p></div>')}
-function award(j){let ids=Array.from(D.querySelectorAll('[aria-pressed=true]'),b=>+b.dataset.p);if(!ids.length){$('#warn').textContent='Pick at least one player.';return}state.log.unshift({j,ids});persist();D.close();render();note('+'+tasks[j][4]+' pts · '+ids.map(i=>state.names[i]).join(', '))}
-function board(){C.innerHTML='<div class="bar"><h2>Scoreboard</h2><button onclick="go(1)">Play a challenge</button></div><p>Edit names below. Rounds and saves live on this device.</p><div class="rank">'+state.names.map((n,i)=>'<div class="panel"><div class="score">'+state.log.reduce((a,l)=>a+(l.ids.includes(i)?tasks[l.j][4]:0),0)+'</div><input aria-label="Player '+(i+1)+'" maxlength=18 value="'+esc(n)+'" onchange="state.names['+i+']=this.value.trim()||state.names['+i+'];persist();board()"></div>').join('')+'</div><p>'+state.done.length+' stops visited · '+new Set(state.log.map(x=>x.j)).size+' of '+tasks.length+' challenges tried</p><div class="bar"><h3>Round history</h3></div>'+state.log.map(({j,ids},i)=>'<div class="panel row"><div style="flex:1"><b>'+tasks[j][0]+'</b><div class="sub">'+ids.map(k=>esc(state.names[k])).join(', ')+' · +'+tasks[j][4]+' each</div></div><button onclick="undo('+i+')">Undo</button></div>').join('')+(!state.log.length?'<p>Play your first round to start the leaderboard.</p>':'')}
-function undo(i){modal('<h3>Undo '+tasks[state.log[i].j][0]+'?</h3><p>This removes the points from this round.</p><button onclick="state.log.splice('+i+',1);persist();D.close();board()">Remove round</button>')}
-render();forecast();setInterval(forecast,1800000)
+function award(j){let ids=Array.from(D.querySelectorAll('[aria-pressed=true]'),b=>+b.dataset.p);if(!ids.length){$('#warn').textContent='Pick at least one player.';return}changeScore({kind:'round',j,ids});D.close();render();note('+'+tasks[j][4]+' pts · '+ids.map(i=>state.names[i]).join(', '))}
+function board(){C.innerHTML='<div class="bar"><h2>Scoreboard</h2><button onclick="go(1)">Play a challenge</button></div>'+scorePanel()+'<div class="rank">'+state.names.map((n,i)=>'<div class="panel"><div class="score">'+state.log.reduce((a,l)=>a+(l.ids.includes(i)?tasks[l.j][4]:0),0)+'</div><input aria-label="Player '+(i+1)+'" maxlength=18 value="'+esc(n)+'" onchange="renamePlayer('+i+',this.value)"></div>').join('')+'</div><p>'+state.done.length+' stops visited · '+new Set(state.log.map(x=>x.j)).size+' of '+tasks.length+' challenges tried</p><div class="bar"><h3>Round history</h3></div>'+state.log.map(({j,ids},i)=>'<div class="panel row"><div style="flex:1"><b>'+tasks[j][0]+'</b><div class="sub">'+ids.map(k=>esc(state.names[k])).join(', ')+' · +'+tasks[j][4]+' each</div></div><button onclick="undo('+i+')">Undo</button></div>').join('')+(!state.log.length?'<p>Play your first round to start the leaderboard.</p>':'')}
+const teamSlot='ny26.team',prefs='ny26.club.',defaults=['Player 1','Player 2','Player 3']
+let team=localStorage.getItem(teamSlot),busy=false,confirmed=[],statusText='Connecting…',invite=null,queuedSetup=null,undoId=null
+const randomHex=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),x=>x.toString(16).padStart(2,'0')).join('')
+const teamFormat=/^[\w-]{40,200}\.[a-f0-9]{64}$/
+if(!teamFormat.test(team))team=null
+function bucket(){return prefs+team.slice(-24)+'.'}
+function pending(){return Object.keys(localStorage).filter(k=>k.startsWith(bucket()+'out.')).map(k=>JSON.parse(localStorage.getItem(k))).sort((a,b)=>a.at-b.at)}
+function queue(data){let entry={...data,id:randomHex(16),at:Date.now()};localStorage.setItem(bucket()+'out.'+entry.id,JSON.stringify(entry))}
+function applyEvents(){
+ const seen=new Set(),names=defaults.slice(),log=new Map()
+ for(const x of confirmed.concat(pending())){
+ if(seen.has(x.id))continue
+ seen.add(x.id)
+ if(x.kind==='name'&&[0,1,2].includes(x.i)&&typeof x.value==='string')names[x.i]=x.value.slice(0,18)
+ if(x.kind==='round'&&Number.isInteger(x.j)&&tasks[x.j]&&Array.isArray(x.ids)&&x.ids.every(i=>[0,1,2].includes(i)))log.set(x.id,x)
+ if(x.kind==='undo')log.delete(x.target)
+ }
+ state.names=names;state.log=Array.from(log.values()).reverse()
+}
+function status(s){statusText=s;let b=$('#syncLabel');if(b)b.textContent=s;let e=$('#teamFlag');if(e)e.textContent=s}
+function scorePanel(){
+ if(!team)return '<div class="panel"><b>On this device</b><p>Open your private team link to sync scores across phones. Your bookmarks and visits always stay local.</p></div>'
+ return '<div class="panel"><small>SHARED SCOREBOARD</small><p id="syncLabel" role="status">'+esc(statusText)+'</p><div class="wrap"><button class="gold" onclick="copyTeam()">Copy team link</button><button onclick="syncTeam()">Sync now</button></div><p class="sub">Keep a copy of the link. Anyone with it can read and edit names and rounds. Bookmarks and visits stay on each device.</p></div>'
+}
+async function copyTeam(){
+ let link=location.origin+location.pathname+'#team='+team
+ try{await navigator.clipboard.writeText(link);note('Private team link copied. Share only with your group.')}
+ catch{modal('<h3>Private team link</h3><p>Copy this link to invite your group.</p><textarea readonly style="width:100%;height:120px">'+esc(link)+'</textarea>')}
+}
+function changeScore(x){
+ if(team){queue(x);applyEvents();status('Saved here · sync pending');syncTeam()}
+ else{if(x.kind==='round')state.log.unshift(x);if(x.kind==='name')state.names[x.i]=x.value;if(x.kind==='undo')state.log.splice(x.index,1);persist()}
+}
+function renamePlayer(i,v){v=v.trim().slice(0,18);if(v&&state.names[i]!==v)changeScore({kind:'name',i,value:v});board()}
+function undo(i){undoId=state.log[i].id;modal('<h3>Undo '+tasks[state.log[i].j][0]+'?</h3><p>This removes the points from this round'+(team?' for everyone':'')+'.</p><button onclick="changeScore({kind:&quot;undo&quot;,target:undoId,index:'+i+'});D.close();board()">Remove round</button>')}
+async function syncTeam(){
+ if(!team||busy||localStorage.getItem(teamSlot)!==team)return
+ busy=true;let retry=false
+ try{
+ let [deployment,key]=team.split('.'),raw=Uint8Array.from(key.match(/../g),c=>parseInt(c,16))
+ let auth=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),x=>x.toString(16).padStart(2,'0')).join('')
+ let secret=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['encrypt','decrypt']), enc=new TextEncoder()
+ const batch=pending().slice(0,20),add=[]
+ for(let x of batch){let iv=crypto.getRandomValues(new Uint8Array(12)),encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(x.id)},secret,enc.encode(JSON.stringify(x)));add.push(x.id+':'+btoa(String.fromCharCode(...iv,...new Uint8Array(encrypted))))}
+ let init=!!localStorage.getItem(bucket()+'init')
+ status(batch.length?'Saving '+batch.length+' update(s)…':'Checking for updates…')
+ let res=await fetch('https://script.google.com/macros/s/'+deployment+'/exec',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({auth,init,from:confirmed.length,add}),signal:AbortSignal.timeout(25000)})
+ let data=await res.json()
+ if(data.error==='key'||data.error==='full')throw Error(data.error)
+ if(!res.ok||!Array.isArray(data.rows)||data.total!==confirmed.length+data.rows.length)throw Error('response')
+ let fresh=[]
+ for(const row of data.rows){let [id,str]=row.split(':'),bytes=Uint8Array.from(atob(str),c=>c.charCodeAt(0))
+ let plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12),additionalData:enc.encode(id)},secret,bytes.slice(12))
+ let x=JSON.parse(new TextDecoder().decode(plain));if(x.id!==id)throw Error('identity');fresh.push(x)}
+ confirmed.push(...fresh)
+ localStorage.setItem(bucket()+'cache',JSON.stringify(confirmed))
+ for(const x of confirmed)localStorage.removeItem(bucket()+'out.'+x.id)
+ localStorage.removeItem(bucket()+'init')
+ retry=pending().length>0
+ status(retry?'More updates pending':'Synced · '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}))
+ if(fresh.length){applyEvents();if(tab===2&&document.activeElement?.tagName!=='INPUT'&&!D.open)board();if(tab===1&&!D.open)challengeList()}
+ }catch(e){status(e.message==='key'?'Team link rejected. Reopen the original invite.':e.message==='full'?'Board full · updates kept here':(pending().length?'Saved here only':'Sync unavailable')+' · retrying automatically')}
+ finally{busy=false;if(retry)setTimeout(syncTeam,200)}
+}
+function joinBoard(){
+ const first=!!queuedSetup
+ team=first?queuedSetup+'.'+randomHex(32):invite
+ localStorage.setItem(teamSlot,team)
+ if(first){localStorage.setItem(bucket()+'init','1');queue({kind:'start'})
+ state.names.forEach((value,i)=>{if(value!==defaults[i])queue({kind:'name',i,value})})
+ for(let x of state.log.slice().reverse())queue({kind:'round',j:x.j,ids:x.ids})}
+ D.close();location.reload()
+}
+function readTeam(){
+ const m=location.hash.match(/^#(setup|team)=(.+)$/)
+ if(!m)return
+ history.replaceState(null,'',location.pathname+location.search)
+ if(team){if(m[2]!==team&&m[1]==='team')note('A different team is already connected here.');go(2);return}
+ if(m[1]==='setup'&&/^[\w-]{40,200}$/.test(m[2])){queuedSetup=m[2];invite=null}
+ else if(m[1]==='team'&&teamFormat.test(m[2])){invite=m[2];queuedSetup=null}
+ else return note('Incomplete team link')
+ modal('<small>NYC SIDEQUESTS</small><h2>'+(queuedSetup?'Create shared board':'Join shared board')+'</h2><p>'+(queuedSetup?'Copy this device’s existing rounds and player names to your new encrypted board.':'The shared names and results will appear here. Your previous local scores stay separate.')+'</p><p>Everyone with the private link can edit results. Bookmarks and visits stay local.</p><button class="gold" onclick="joinBoard()">'+(queuedSetup?'Create board':'Join team')+'</button>')
+}
+if(team){
+ confirmed=JSON.parse(localStorage.getItem(bucket()+'cache')||'[]');applyEvents()
+ let el=document.createElement('button');el.id='teamFlag';el.style='width:100%;margin:0 0 12px;color:#83ebd5';el.onclick=()=>go(2);$('main').prepend(el)
+ tab=location.hash.startsWith('#picks=')?0:2;syncTeam()
+ setInterval(()=>{if(!document.hidden)syncTeam()},30000)
+ window.addEventListener('online',syncTeam)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncTeam()})
+ window.addEventListener('storage',e=>{if(e.key===teamSlot)location.reload()})
+}
+window.addEventListener('hashchange',readTeam)
+render();readTeam();forecast();setInterval(forecast,1800000)
 
 if(typeof location!=='undefined'){shared();window.addEventListener('hashchange',shared)}</script></body></html>
 
