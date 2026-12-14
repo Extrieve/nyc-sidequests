@@ -172,7 +172,18 @@ html{scroll-padding:12px 0 90px}
 #jumpUp{position:fixed;right:4%;bottom:24px;z-index:1200;box-shadow:0 3px 14px #0006;background:#e0d3ff;color:#17151d;border-radius:50%;width:46px;height:46px;font-size:21px}
 :focus-visible{outline:3px solid #a296ff;outline-offset:2px}
 @media(max-width:760px){.ideaLayout{grid-template-columns:minmax(0,1fr);gap:8px}#ideaForm,#ideaBox{padding:15px}#ideaForm button{font-size:14px}#ideaForm input,#tools input{font-size:16px}#jumpUp{bottom:calc(79px + env(safe-area-inset-bottom))}header nav button:nth-child(5){font-size:12px}header nav button:nth-child(5)::after{content:none}#chips:not(.forGear) .mobileCategory{width:auto;flex:1 1 105px}#chips:not(.forGear):not(.eats)>button{flex:1 1 auto}#chips:not(.forGear):not(.eats)>button,#chips:not(.forGear) select{font-size:13px;min-height:40px}#ideasBar button{font-size:14px}}
-</style><body><header><button class="brand row" id="logo" aria-label="Back to Explore" onclick="go(0)"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20431%20431%22%20stroke%3D%22%23161213%22%20stroke-width%3D%223.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20d%3D%22M0%200H431V431H0z%22%2F%3E%0A%3Cpath%20fill%3D%22%23a36a52%22%20d%3D%22M-8%20115Q66%2089%2078%20171L88%20273Q138%20302%20126%20365Q185%20338%20170%20437H-5ZM248%20439Q268%20348%20340%20407L430%20340V435Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M3%2091Q53%2050%2066%20116L58%20162L49%20174L58%20200L29%20230L-6%20177Z%20M64%20199L111%20192L143%20156Q153%20155%20142%20189Q158%20170%20151%20200Q161%20205%20149%20222Q154%20239%20130%20232L113%20237L103%20228L72%20244Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23050605%22%20d%3D%22M-4%20123L4%2068L13%2045L25%2034L34%2040L38%2038L51%2044L71%2078L66%2075L74%20118L65%20104L56%20142L55%20114L44%20143L47%20106L31%20134L35%20105L17%20127L20%20107L9%20136L11%20109Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M28%20143L35%20127L33%20162L28%20166Z%20M49%20144L55%20128L52%20159L48%20165Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M32%20138L31%20156M52%20141L50%20155M25%20186L34%20181L43%20190M39%20163L36%20171L40%20173M133%20207L149%20204M134%20217L148%20222%22%2F%3E%0A%3Cpath%20fill%3D%22%23080706%22%20d%3D%22M29%20342L80%20310Q123%20292%20128%20342L135%20387L74%20400L57%20376L37%20385Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M-6%20176L13%20197L36%20216L51%20184L63%20182L76%20201L85%20181L108%20219L95%20250L72%20246L98%20292L68%20335L51%20364L6%20336L-6%20275L17%20278L-5%20251ZM78%20408Q78%20366%2098%20342Q107%20341%2093%20397L103%20426L89%20428ZM124%20366Q128%20289%20145%20294Q148%20302%20143%20312Q176%20284%20148%20373Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M13%20199L18%20230L36%20216L54%20252L56%20207L47%20210L63%20224L65%20195M-2%20251Q33%20265%2013%20283M59%20257L84%20293M92%20242L103%20231%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M-4%20274L14%20288L40%20341L53%20345L58%20362L48%20374L27%20356L-4%20314ZM66%20329Q88%20289%2079%20280L98%20302L92%20324L84%20345L79%20327Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23535056%22%20d%3D%22M30%20355L54%20372L59%20393L38%20385Z%22%2F%3E%3Cpath%20d%3D%22M39%20368L50%20377M42%20377L50%20383M53%20362L62%20355L53%20382%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20fill%3D%22%23eed7a9%22%20d%3D%22M245%20239L211%20208L193%20180Q184%20181%20198%20208L183%20187Q175%20191%20189%20213Q169%20204%20185%20225L180%20234L195%20232L187%20248L206%20245L233%20263ZM388%20157L335%20161L329%20194L339%20212L326%20242L358%20282L393%20276Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M335%20205L350%20202L345%20230L337%20224Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23171416%22%20d%3D%22M345%20210L342%20222L344%20227ZM326%20187L347%20196L353%20190L344%20202ZM335%20254L350%20260L350%20269Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e3081f%22%20d%3D%22M425%20311L367%20278L350%20322L321%20309L231%20229L221%20251L307%20340L359%20385L329%20432H430Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23370814%22%20d%3D%22M227%20253L256%20267L301%20310L314%20312L326%20339L354%20352L365%20387L301%20334Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ff7924%22%20d%3D%22M439%2072L417%2085Q371%2065%20343%20129L313%20176L330%20173L325%20185L367%20153L369%20197L377%20241L370%20265L379%20309L365%20339L365%20323L341%20423L354%20412L343%20440L400%20424L441%20403Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e90022%22%20d%3D%22M359%20143L372%20104L396%20132L387%20144ZM362%20146L369%20178L361%20177Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M394%20134L402%20174L403%20195M374%20269L386%20302L368%20347M125%2074L143%2069M130%2098L156%2085M138%20124L161%20101M243%20119L263%20129M251%20142L267%20156M241%20157L248%20178%22%2F%3E%0A%3Cpath%20fill%3D%22%23008849%22%20d%3D%22M173%2027L181%2018L185%2025L185%2029L194%2034Q211%2028%20215%2066L207%2063L209%2077L198%2066L197%2074L191%2055L187%2042L179%2032ZM245%2032L253%2041L246%2048L241%2068Q249%2085%20231%20105L226%2098L218%20100L220%2090L212%2088L220%2067L228%2063L242%2044ZM164%20136L183%20108L182%20120L189%20122L179%20136L190%20137L177%20157L169%20154ZM223%20117L231%20109L240%20132L224%20146L213%20132L222%20134Z%22%2F%3E%0A%3Cpath%20stroke-width%3D%222%22%20fill%3D%22%23fee565%22%20d%3D%22M199%2078L205%2094L213%2090L207%20108L216%20114L203%20115L202%20130L195%20113L188%20110L198%20104Z%22%2F%3E%0A%3C%2Fsvg%3E"><span>Los hermanos<em>3 integrantes · NYC</em></span></button><nav></nav><button id="saved" onclick="go(3)"></button></header><main><div id="banner"><canvas id="city"></canvas><div class="mono">DEC 19, 2026 – JAN 4, 2027</div><h1 style="margin:0" aria-label="NYC Sidequests"><canvas id="title"></canvas>NYC <i>Sidequests</i></h1><button id="sticker" onclick="nextChat()" aria-label="Next sibling meme"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20431%20431%22%20stroke%3D%22%23161213%22%20stroke-width%3D%223.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20d%3D%22M0%200H431V431H0z%22%2F%3E%0A%3Cpath%20fill%3D%22%23a36a52%22%20d%3D%22M-8%20115Q66%2089%2078%20171L88%20273Q138%20302%20126%20365Q185%20338%20170%20437H-5ZM248%20439Q268%20348%20340%20407L430%20340V435Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M3%2091Q53%2050%2066%20116L58%20162L49%20174L58%20200L29%20230L-6%20177Z%20M64%20199L111%20192L143%20156Q153%20155%20142%20189Q158%20170%20151%20200Q161%20205%20149%20222Q154%20239%20130%20232L113%20237L103%20228L72%20244Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23050605%22%20d%3D%22M-4%20123L4%2068L13%2045L25%2034L34%2040L38%2038L51%2044L71%2078L66%2075L74%20118L65%20104L56%20142L55%20114L44%20143L47%20106L31%20134L35%20105L17%20127L20%20107L9%20136L11%20109Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M28%20143L35%20127L33%20162L28%20166Z%20M49%20144L55%20128L52%20159L48%20165Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M32%20138L31%20156M52%20141L50%20155M25%20186L34%20181L43%20190M39%20163L36%20171L40%20173M133%20207L149%20204M134%20217L148%20222%22%2F%3E%0A%3Cpath%20fill%3D%22%23080706%22%20d%3D%22M29%20342L80%20310Q123%20292%20128%20342L135%20387L74%20400L57%20376L37%20385Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M-6%20176L13%20197L36%20216L51%20184L63%20182L76%20201L85%20181L108%20219L95%20250L72%20246L98%20292L68%20335L51%20364L6%20336L-6%20275L17%20278L-5%20251ZM78%20408Q78%20366%2098%20342Q107%20341%2093%20397L103%20426L89%20428ZM124%20366Q128%20289%20145%20294Q148%20302%20143%20312Q176%20284%20148%20373Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M13%20199L18%20230L36%20216L54%20252L56%20207L47%20210L63%20224L65%20195M-2%20251Q33%20265%2013%20283M59%20257L84%20293M92%20242L103%20231%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M-4%20274L14%20288L40%20341L53%20345L58%20362L48%20374L27%20356L-4%20314ZM66%20329Q88%20289%2079%20280L98%20302L92%20324L84%20345L79%20327Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23535056%22%20d%3D%22M30%20355L54%20372L59%20393L38%20385Z%22%2F%3E%3Cpath%20d%3D%22M39%20368L50%20377M42%20377L50%20383M53%20362L62%20355L53%20382%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20fill%3D%22%23eed7a9%22%20d%3D%22M245%20239L211%20208L193%20180Q184%20181%20198%20208L183%20187Q175%20191%20189%20213Q169%20204%20185%20225L180%20234L195%20232L187%20248L206%20245L233%20263ZM388%20157L335%20161L329%20194L339%20212L326%20242L358%20282L393%20276Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M335%20205L350%20202L345%20230L337%20224Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23171416%22%20d%3D%22M345%20210L342%20222L344%20227ZM326%20187L347%20196L353%20190L344%20202ZM335%20254L350%20260L350%20269Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e3081f%22%20d%3D%22M425%20311L367%20278L350%20322L321%20309L231%20229L221%20251L307%20340L359%20385L329%20432H430Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23370814%22%20d%3D%22M227%20253L256%20267L301%20310L314%20312L326%20339L354%20352L365%20387L301%20334Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ff7924%22%20d%3D%22M439%2072L417%2085Q371%2065%20343%20129L313%20176L330%20173L325%20185L367%20153L369%20197L377%20241L370%20265L379%20309L365%20339L365%20323L341%20423L354%20412L343%20440L400%20424L441%20403Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e90022%22%20d%3D%22M359%20143L372%20104L396%20132L387%20144ZM362%20146L369%20178L361%20177Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M394%20134L402%20174L403%20195M374%20269L386%20302L368%20347M125%2074L143%2069M130%2098L156%2085M138%20124L161%20101M243%20119L263%20129M251%20142L267%20156M241%20157L248%20178%22%2F%3E%0A%3Cpath%20fill%3D%22%23008849%22%20d%3D%22M173%2027L181%2018L185%2025L185%2029L194%2034Q211%2028%20215%2066L207%2063L209%2077L198%2066L197%2074L191%2055L187%2042L179%2032ZM245%2032L253%2041L246%2048L241%2068Q249%2085%20231%20105L226%2098L218%20100L220%2090L212%2088L220%2067L228%2063L242%2044ZM164%20136L183%20108L182%20120L189%20122L179%20136L190%20137L177%20157L169%20154ZM223%20117L231%20109L240%20132L224%20146L213%20132L222%20134Z%22%2F%3E%0A%3Cpath%20stroke-width%3D%222%22%20fill%3D%22%23fee565%22%20d%3D%22M199%2078L205%2094L213%2090L207%20108L216%20114L203%20115L202%20130L195%20113L188%20110L198%20104Z%22%2F%3E%0A%3C%2Fsvg%3E" alt="Shinji and Asuka on the couch, bottles colliding"></button><button id="banter" onclick="nextChat()" title="Tap for another exchange" aria-live="polite"><span>queda cerca?</span><span>sí, son 12 km</span></button><div class="row"><button class="gold" id="loc" onclick="locate()">Near me</button><button id="roll" onclick="randomPick()">Surprise me</button></div></div><div id="ideasBar"><button onclick="editIdea()">+ Add idea</button><button onclick="go(2)">Scores</button><button class="flat" style="margin-left:auto" onclick="howTo()">Ayuda</button></div><div id="weather"></div><div id="content"></div><button id="jumpUp" hidden aria-label="Back to top" onclick="scrollTo(0,0)">↑</button><footer>NYC local dates · Use a private team link for shared scores and ideas. Distances are straight-line estimates. Check holiday hours and ticket availability before heading out. Free means free to enter. $ = casual, $$ = higher spend.<br>Photos are illustrative and may show earlier events, similar products or other branches. <br>Forecasts by <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=40.75&lon=-73.98" target="_blank">Check NWS forecast</a></footer></main><dialog></dialog><div id="msg" hidden></div><script>const areas=['Chinatown','Midtown','Village','Brooklyn','Uptown','Downtown','Queens','Chelsea','Bronx']
+</style><style>
+#ideaForm fieldset{padding:0;border:0;margin:0;min-inline-size:0}
+#ideaForm button:disabled{opacity:.65}#ideaFeedback{overflow-wrap:anywhere}
+#draftBox:not(:empty),#privateBox:not(:empty){padding:16px;margin:14px 0;border-radius:16px;border:1px solid #514562}
+#ideaBox .bar{margin:0 0 4px;display:flex;justify-content:space-between}
+#ideaBox #publicStatus{margin:0 0 12px}
+#ideaBox .ideaCard,.spotrow .ideaCard{overflow-wrap:anywhere}
+.spotstrip{margin:0 0 16px}.spotstrip .bar{justify-content:space-between}.spotrow{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity}
+.spotrow .ideaCard{min-width:min(310px,85%);max-width:360px;scroll-snap-align:start;flex:none;padding:14px;background:#23202f;border-radius:14px;border:1px solid #a68ac3;margin:0}
+.spotrow .ideaCard .wrap{gap:6px}.spotrow button,.spotrow a{padding:6px 10px}
+#draftBox .ideaCard .wrap{gap:7px}
+</style><body><header><button class="brand row" id="logo" aria-label="Back to Explore" onclick="go(0)"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20431%20431%22%20stroke%3D%22%23161213%22%20stroke-width%3D%223.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20d%3D%22M0%200H431V431H0z%22%2F%3E%0A%3Cpath%20fill%3D%22%23a36a52%22%20d%3D%22M-8%20115Q66%2089%2078%20171L88%20273Q138%20302%20126%20365Q185%20338%20170%20437H-5ZM248%20439Q268%20348%20340%20407L430%20340V435Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M3%2091Q53%2050%2066%20116L58%20162L49%20174L58%20200L29%20230L-6%20177Z%20M64%20199L111%20192L143%20156Q153%20155%20142%20189Q158%20170%20151%20200Q161%20205%20149%20222Q154%20239%20130%20232L113%20237L103%20228L72%20244Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23050605%22%20d%3D%22M-4%20123L4%2068L13%2045L25%2034L34%2040L38%2038L51%2044L71%2078L66%2075L74%20118L65%20104L56%20142L55%20114L44%20143L47%20106L31%20134L35%20105L17%20127L20%20107L9%20136L11%20109Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M28%20143L35%20127L33%20162L28%20166Z%20M49%20144L55%20128L52%20159L48%20165Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M32%20138L31%20156M52%20141L50%20155M25%20186L34%20181L43%20190M39%20163L36%20171L40%20173M133%20207L149%20204M134%20217L148%20222%22%2F%3E%0A%3Cpath%20fill%3D%22%23080706%22%20d%3D%22M29%20342L80%20310Q123%20292%20128%20342L135%20387L74%20400L57%20376L37%20385Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M-6%20176L13%20197L36%20216L51%20184L63%20182L76%20201L85%20181L108%20219L95%20250L72%20246L98%20292L68%20335L51%20364L6%20336L-6%20275L17%20278L-5%20251ZM78%20408Q78%20366%2098%20342Q107%20341%2093%20397L103%20426L89%20428ZM124%20366Q128%20289%20145%20294Q148%20302%20143%20312Q176%20284%20148%20373Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M13%20199L18%20230L36%20216L54%20252L56%20207L47%20210L63%20224L65%20195M-2%20251Q33%20265%2013%20283M59%20257L84%20293M92%20242L103%20231%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M-4%20274L14%20288L40%20341L53%20345L58%20362L48%20374L27%20356L-4%20314ZM66%20329Q88%20289%2079%20280L98%20302L92%20324L84%20345L79%20327Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23535056%22%20d%3D%22M30%20355L54%20372L59%20393L38%20385Z%22%2F%3E%3Cpath%20d%3D%22M39%20368L50%20377M42%20377L50%20383M53%20362L62%20355L53%20382%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20fill%3D%22%23eed7a9%22%20d%3D%22M245%20239L211%20208L193%20180Q184%20181%20198%20208L183%20187Q175%20191%20189%20213Q169%20204%20185%20225L180%20234L195%20232L187%20248L206%20245L233%20263ZM388%20157L335%20161L329%20194L339%20212L326%20242L358%20282L393%20276Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M335%20205L350%20202L345%20230L337%20224Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23171416%22%20d%3D%22M345%20210L342%20222L344%20227ZM326%20187L347%20196L353%20190L344%20202ZM335%20254L350%20260L350%20269Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e3081f%22%20d%3D%22M425%20311L367%20278L350%20322L321%20309L231%20229L221%20251L307%20340L359%20385L329%20432H430Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23370814%22%20d%3D%22M227%20253L256%20267L301%20310L314%20312L326%20339L354%20352L365%20387L301%20334Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ff7924%22%20d%3D%22M439%2072L417%2085Q371%2065%20343%20129L313%20176L330%20173L325%20185L367%20153L369%20197L377%20241L370%20265L379%20309L365%20339L365%20323L341%20423L354%20412L343%20440L400%20424L441%20403Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e90022%22%20d%3D%22M359%20143L372%20104L396%20132L387%20144ZM362%20146L369%20178L361%20177Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M394%20134L402%20174L403%20195M374%20269L386%20302L368%20347M125%2074L143%2069M130%2098L156%2085M138%20124L161%20101M243%20119L263%20129M251%20142L267%20156M241%20157L248%20178%22%2F%3E%0A%3Cpath%20fill%3D%22%23008849%22%20d%3D%22M173%2027L181%2018L185%2025L185%2029L194%2034Q211%2028%20215%2066L207%2063L209%2077L198%2066L197%2074L191%2055L187%2042L179%2032ZM245%2032L253%2041L246%2048L241%2068Q249%2085%20231%20105L226%2098L218%20100L220%2090L212%2088L220%2067L228%2063L242%2044ZM164%20136L183%20108L182%20120L189%20122L179%20136L190%20137L177%20157L169%20154ZM223%20117L231%20109L240%20132L224%20146L213%20132L222%20134Z%22%2F%3E%0A%3Cpath%20stroke-width%3D%222%22%20fill%3D%22%23fee565%22%20d%3D%22M199%2078L205%2094L213%2090L207%20108L216%20114L203%20115L202%20130L195%20113L188%20110L198%20104Z%22%2F%3E%0A%3C%2Fsvg%3E"><span>Los hermanos<em>3 integrantes · NYC</em></span></button><nav></nav><button id="saved" onclick="go(3)"></button></header><main><div id="banner"><canvas id="city"></canvas><div class="mono">DEC 19, 2026 – JAN 4, 2027</div><h1 style="margin:0" aria-label="NYC Sidequests"><canvas id="title"></canvas>NYC <i>Sidequests</i></h1><button id="sticker" onclick="nextChat()" aria-label="Next sibling meme"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20431%20431%22%20stroke%3D%22%23161213%22%20stroke-width%3D%223.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20d%3D%22M0%200H431V431H0z%22%2F%3E%0A%3Cpath%20fill%3D%22%23a36a52%22%20d%3D%22M-8%20115Q66%2089%2078%20171L88%20273Q138%20302%20126%20365Q185%20338%20170%20437H-5ZM248%20439Q268%20348%20340%20407L430%20340V435Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M3%2091Q53%2050%2066%20116L58%20162L49%20174L58%20200L29%20230L-6%20177Z%20M64%20199L111%20192L143%20156Q153%20155%20142%20189Q158%20170%20151%20200Q161%20205%20149%20222Q154%20239%20130%20232L113%20237L103%20228L72%20244Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23050605%22%20d%3D%22M-4%20123L4%2068L13%2045L25%2034L34%2040L38%2038L51%2044L71%2078L66%2075L74%20118L65%20104L56%20142L55%20114L44%20143L47%20106L31%20134L35%20105L17%20127L20%20107L9%20136L11%20109Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M28%20143L35%20127L33%20162L28%20166Z%20M49%20144L55%20128L52%20159L48%20165Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M32%20138L31%20156M52%20141L50%20155M25%20186L34%20181L43%20190M39%20163L36%20171L40%20173M133%20207L149%20204M134%20217L148%20222%22%2F%3E%0A%3Cpath%20fill%3D%22%23080706%22%20d%3D%22M29%20342L80%20310Q123%20292%20128%20342L135%20387L74%20400L57%20376L37%20385Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M-6%20176L13%20197L36%20216L51%20184L63%20182L76%20201L85%20181L108%20219L95%20250L72%20246L98%20292L68%20335L51%20364L6%20336L-6%20275L17%20278L-5%20251ZM78%20408Q78%20366%2098%20342Q107%20341%2093%20397L103%20426L89%20428ZM124%20366Q128%20289%20145%20294Q148%20302%20143%20312Q176%20284%20148%20373Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M13%20199L18%20230L36%20216L54%20252L56%20207L47%20210L63%20224L65%20195M-2%20251Q33%20265%2013%20283M59%20257L84%20293M92%20242L103%20231%22%2F%3E%0A%3Cpath%20fill%3D%22%23e8dda3%22%20d%3D%22M-4%20274L14%20288L40%20341L53%20345L58%20362L48%20374L27%20356L-4%20314ZM66%20329Q88%20289%2079%20280L98%20302L92%20324L84%20345L79%20327Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23535056%22%20d%3D%22M30%20355L54%20372L59%20393L38%20385Z%22%2F%3E%3Cpath%20d%3D%22M39%20368L50%20377M42%20377L50%20383M53%20362L62%20355L53%20382%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20fill%3D%22%23eed7a9%22%20d%3D%22M245%20239L211%20208L193%20180Q184%20181%20198%20208L183%20187Q175%20191%20189%20213Q169%20204%20185%20225L180%20234L195%20232L187%20248L206%20245L233%20263ZM388%20157L335%20161L329%20194L339%20212L326%20242L358%20282L393%20276Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M335%20205L350%20202L345%20230L337%20224Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23171416%22%20d%3D%22M345%20210L342%20222L344%20227ZM326%20187L347%20196L353%20190L344%20202ZM335%20254L350%20260L350%20269Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e3081f%22%20d%3D%22M425%20311L367%20278L350%20322L321%20309L231%20229L221%20251L307%20340L359%20385L329%20432H430Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23370814%22%20d%3D%22M227%20253L256%20267L301%20310L314%20312L326%20339L354%20352L365%20387L301%20334Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23ff7924%22%20d%3D%22M439%2072L417%2085Q371%2065%20343%20129L313%20176L330%20173L325%20185L367%20153L369%20197L377%20241L370%20265L379%20309L365%20339L365%20323L341%20423L354%20412L343%20440L400%20424L441%20403Z%22%2F%3E%0A%3Cpath%20fill%3D%22%23e90022%22%20d%3D%22M359%20143L372%20104L396%20132L387%20144ZM362%20146L369%20178L361%20177Z%22%2F%3E%0A%3Cpath%20fill%3D%22none%22%20d%3D%22M394%20134L402%20174L403%20195M374%20269L386%20302L368%20347M125%2074L143%2069M130%2098L156%2085M138%20124L161%20101M243%20119L263%20129M251%20142L267%20156M241%20157L248%20178%22%2F%3E%0A%3Cpath%20fill%3D%22%23008849%22%20d%3D%22M173%2027L181%2018L185%2025L185%2029L194%2034Q211%2028%20215%2066L207%2063L209%2077L198%2066L197%2074L191%2055L187%2042L179%2032ZM245%2032L253%2041L246%2048L241%2068Q249%2085%20231%20105L226%2098L218%20100L220%2090L212%2088L220%2067L228%2063L242%2044ZM164%20136L183%20108L182%20120L189%20122L179%20136L190%20137L177%20157L169%20154ZM223%20117L231%20109L240%20132L224%20146L213%20132L222%20134Z%22%2F%3E%0A%3Cpath%20stroke-width%3D%222%22%20fill%3D%22%23fee565%22%20d%3D%22M199%2078L205%2094L213%2090L207%20108L216%20114L203%20115L202%20130L195%20113L188%20110L198%20104Z%22%2F%3E%0A%3C%2Fsvg%3E" alt="Shinji and Asuka on the couch, bottles colliding"></button><button id="banter" onclick="nextChat()" title="Tap for another exchange" aria-live="polite"><span>queda cerca?</span><span>sí, son 12 km</span></button><div class="row"><button class="gold" id="loc" onclick="locate()">Near me</button><button id="roll" onclick="randomPick()">Surprise me</button></div></div><div id="ideasBar"><button onclick="editIdea()">+ Add spot</button><button onclick="go(2)">Scores</button><button class="flat" style="margin-left:auto" onclick="howTo()">Ayuda</button></div><div id="weather"></div><div id="content"></div><button id="jumpUp" hidden aria-label="Back to top" onclick="scrollTo(0,0)">↑</button><footer>NYC local dates · Spots are public. Use a private team link for scores. Distances are straight-line estimates. Check holiday hours and ticket availability before heading out. Free means free to enter. $ = casual, $$ = higher spend.<br>Photos are illustrative and may show earlier events, similar products or other branches. <br>Forecasts by <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=40.75&lon=-73.98" target="_blank">Check NWS forecast</a></footer></main><dialog></dialog><div id="msg" hidden></div><script>const areas=['Chinatown','Midtown','Village','Brooklyn','Uptown','Downtown','Queens','Chelsea','Bronx']
 const raw=`Chinatown Fair|0|Arcade|8 Mott St|7137,739|$|45|Pick a rhythm game and a racing game. Give each other one practice round first.|0
 Bryant Park Winter Village|1|Holiday|Bryant Park|7536,9837|Free|60|Walk the gift stalls and compare hot chocolate. Skating requires a separate reservation and rental skates cost extra.|1|0-15|https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park
 Mei Lai Wah|0|Food|64 Bayard St|7157,986|$|15|Split a pineapple BBQ pork bun while the topping is still crisp.|2
@@ -487,7 +498,7 @@ function matches(s){let words=clean([s.name,s.area,s.cat,s.tip,s.addr,s.tags,qui
 paths.food='M4 2v6c0 4 7 4 7 0V2M7.5 2v20M19 2c-3 3-4 7-4 11h4m0-11v20'
 function nav(){
  const current=tab===2?1:tab
- $('nav').innerHTML=[0,6,4,5,1,7].map(i=>'<button class="'+(current===i?'on':'')+'" '+(current===i?'aria-current="page"':'')+' onclick="go('+i+')">'+ico(['pin','cup','score','save','map','gear','food','idea'][i])+['Explore','Play','Scores','','Map','Gear','Food','Ideas'][i]+'</button>').join('')
+ $('nav').innerHTML=[0,6,4,5,1,7].map(i=>'<button class="'+(current===i?'on':'')+'" '+(current===i?'aria-current="page"':'')+' onclick="go('+i+')">'+ico(['pin','cup','score','save','map','gear','food','idea'][i])+['Explore','Play','Scores','','Map','Gear','Food','Spots'][i]+'</button>').join('')
  $('#saved').innerHTML=ico('save',tab===3)+'Saved '+state.saved.length
 }
 function playNav(){return '<div class="playSwitch"><button class="'+(tab===1?'on':'')+'" onclick="go(1)">Challenges</button><button class="'+(tab===2?'on':'')+'" onclick="go(2)">Scores</button></div>'}
@@ -533,7 +544,7 @@ function suggestions(s,near,j){
 }
 function quickTab(){
  const hash=location.hash.slice(1)
- if(!hash){if(tab!==0&&!D.open)go(0,true);return}
+ if(hash==='spots'){go(7,true);return}if(!hash){if(tab!==0&&!D.open)go(0,true);return}
  if(/^crawl-\d+$/.test(hash)&&walks[+hash.slice(6)]){go(6,true);walkSheet(+hash.slice(6));return}
  let n=hrefs.indexOf(hash)
  if(n>=0){if(tab!==n||D.open)go(n,!storageViews[n]);return}
@@ -552,7 +563,7 @@ function render(){
  if(tab===2)return board()
  let title=tab===6?'Food stops':tab===4?'NYC map':tab===5?'Gear & deals':tab===3?'Saved stops':pos?'Nearby stops':'Explore stops'
  let opts=areas.filter(a=>spots.some(s=>s.area===a&&(!localOnly||allowed(s)||tab===3||savedOnly)&&(tab!==5||s.tags)&&(!listMode()||s.meal)))
- C.innerHTML=(tab===6?crawlBar():tab===0||tab===5?combos(tab===5):tab===3&&state.saved.length?'<button onclick="shareStops()">Copy shared picks</button>':'')+(tab===5?gearInfo()+'<p class="sub">Shopping ideas only. Check size, stock and prices directly with each shop.</p>':'')+'<div class="bar"><h2>'+title+' <span id="count" aria-live="polite" class="sub"></span></h2><div class="row" id="tools"><input aria-label="Search stops" type=search placeholder="'+(tab===6?'Try ramen, donuts, pizza, tres leches…':tab===5?'Shoes, denim, straps…':'Search places or activities')+'" value="'+esc(q)+'" oninput="q=this.value;refreshStops()" onkeydown="if(event.key===&quot;Enter&quot;){this.blur();document.getElementById(&quot;tools&quot;).scrollIntoView()}"><select aria-label="Neighborhood" onchange="area=this.value;pos=nearStop=null;render()"><option value="">All areas</option>'+opts.map(a=>'<option '+(a===area?'selected':'')+'>'+a+'</option>').join('')+'</select><button onclick="only=!only;render()" class="'+(only?'selected':'')+'">'+(only?'✓ ':'')+'Unvisited</button></div></div><div id="chips"></div><div id="clear"></div>'+(tab===4?'<div id="nyMap" aria-label="Map of matching stops"></div><div class="sub" id="mapHint">Tap a numbered pin to zoom in. Tap a single stop for details and walking directions.</div>':'')+'<div id="grid"></div>'
+ C.innerHTML=(tab===6?crawlBar():tab===0||tab===5?combos(tab===5):tab===3&&state.saved.length?'<button onclick="shareStops()">Copy shared picks</button>':'')+(tab===5?gearInfo()+'<p class="sub">Shopping ideas only. Check size, stock and prices directly with each shop.</p>':'')+'<div class="bar"><h2>'+title+' <span id="count" aria-live="polite" class="sub"></span></h2><div class="row" id="tools"><input aria-label="Search stops" type=search placeholder="'+(tab===6?'Try ramen, donuts, pizza, tres leches…':tab===5?'Shoes, denim, straps…':'Search places or activities')+'" value="'+esc(q)+'" oninput="q=this.value;refreshStops()" onkeydown="if(event.key===&quot;Enter&quot;){this.blur();document.getElementById(&quot;tools&quot;).scrollIntoView()}"><select aria-label="Neighborhood" onchange="area=this.value;pos=nearStop=null;render()"><option value="">All areas</option>'+opts.map(a=>'<option '+(a===area?'selected':'')+'>'+a+'</option>').join('')+'</select><button onclick="only=!only;render()" class="'+(only?'selected':'')+'">'+(only?'✓ ':'')+'Unvisited</button></div></div><div id="chips"></div><div id="clear"></div><div id="exploreAdded"></div>'+(tab===4?'<div id="nyMap" aria-label="Map of matching stops"></div><div class="sub" id="mapHint">Tap a numbered pin to zoom in. Tap a single stop for details and walking directions.</div>':'')+'<div id="grid"></div>'
  refreshStops()
 }
 const highlights=[127,73,52,74,50,120,51,78,122,76,13,123,0,81,128,77,4,121,75,60,7,79];function mixRank(s){let i=highlights.indexOf(s.id);return i<0?100+s.id:i}
@@ -563,8 +574,8 @@ function refreshStops(){
  $('#clear').innerHTML=nearForm();visible=spots.filter(s=>matches(s)&&(!mapGear||s.tags))
  if(!pos&&tab===0)visible.sort((a,b)=>mixRank(a)-mixRank(b));if(!pos&&tab===6)visible.sort((a,b)=>(b.id>=73)-(a.id>=73));if(nearStop)visible=visible.filter(s=>s!==nearStop)
  if(pos)visible.sort((a,b)=>km(a,pos)-km(b,pos))
- $('#count').innerText=visible.length
- $('#grid').innerHTML=visible.map(miniCard).join('')||'<div class="panel"><p>'+(tab===3&&!state.saved.length?'“I sent it in the chat” → 847 messages ago. Save stops here.':'No matches. Try another area or reset the filters.')+'</p>'+(tab===3&&!state.saved.length?'<button onclick="go(0)">Explore stops</button>':'<button onclick="resetView()">Reset filters</button>')+(q?'<button onclick="editIdea(null,{name:q})">+ Add as idea</button>':'')+'</div>'
+ $('#count').innerText=visible.length;showShared()
+ $('#grid').innerHTML=visible.map(miniCard).join('')||($('#exploreAdded').innerHTML?'':'<div class="panel"><p>'+(tab===3&&!state.saved.length?'“I sent it in the chat” → 847 messages ago. Save stops here.':'No matches. Try another area or reset the filters.')+'</p>'+(tab===3&&!state.saved.length?'<button onclick="go(0)">Explore stops</button>':'<button onclick="resetView()">Reset filters</button>')+(q?'<button onclick="editIdea(null,{name:q})">+ Add spot</button>':'')+'</div>')
  document.querySelectorAll('article canvas').forEach((c,i)=>paint(c,visible[i].art))
  if(tab===4){if(keepView&&cityMap)pins();else drawMap();keepView=false}
 }
@@ -617,7 +628,7 @@ function buildDetail(i){let s=spots[i],neighbors=spots.filter(a=>a!==s&&allowed(
 if(j<0&&s.meal)j=s.kind==='Pizza'?8:/donut|doughnut/i.test(s.name+s.dish)?22:2
 if(j<0&&s.tags)j=s.cat==='Clothes'?19:s.cat==='Running'?20:s.id===64?14:21
 if(j<0)j=tasks.findIndex(t=>t[2]===s.art)
-modal((trail.length>1||walking?'<button class="backline" onclick="goBackDetail()">Back to '+(trail.length>1?spots[trail.at(-2)].name:'walk')+'</button><br>':'')+'<small>'+s.cat.toUpperCase()+' · '+s.area+'</small><h2 style="margin-right:45px">'+s.name+'</h2><div class="sub">'+s.addr+' · '+s.time+' min · '+(s.tags||s.cost)+'</div>'+imgPreview(s,true)+'<b class="accent">'+when(s)+'</b><p>'+s.tip+'</p><p class="small">Illustrative photo · <a style="min-height:0;padding:0;background:none;border:0;text-decoration:underline" target="_blank" rel="noreferrer" href="'+esc(photos[i][0])+'">Image source</a></p><div class="wrap"><a class="gold" target="_blank" href="https://www.google.com/maps/search/?api=1&query='+address(s)+'">Google Maps</a><button onclick="showPin('+i+')">Show on map</button><button onclick="suggestStop('+i+')">+ Add idea</button>'+(s.url?'<a target="_blank" href="'+s.url+'">Official info</a>':'')+'<button onclick="save('+i+')">'+ico('save',state.saved.includes(i))+(state.saved.includes(i)?'Saved':'Save')+'</button><button onclick="toggle('+i+')">'+(state.done.includes(i)?'✓ Visited':'Mark visited')+'</button></div>'+suggestions(s,near,j))}
+modal((trail.length>1||walking?'<button class="backline" onclick="goBackDetail()">Back to '+(trail.length>1?spots[trail.at(-2)].name:'walk')+'</button><br>':'')+'<small>'+s.cat.toUpperCase()+' · '+s.area+'</small><h2 style="margin-right:45px">'+s.name+'</h2><div class="sub">'+s.addr+' · '+s.time+' min · '+(s.tags||s.cost)+'</div>'+imgPreview(s,true)+'<b class="accent">'+when(s)+'</b><p>'+s.tip+'</p><p class="small">Illustrative photo · <a style="min-height:0;padding:0;background:none;border:0;text-decoration:underline" target="_blank" rel="noreferrer" href="'+esc(photos[i][0])+'">Image source</a></p><div class="wrap"><a class="gold" target="_blank" href="https://www.google.com/maps/search/?api=1&query='+address(s)+'">Google Maps</a><button onclick="showPin('+i+')">Show on map</button><button onclick="suggestStop('+i+')">+ Add spot</button>'+(s.url?'<a target="_blank" href="'+s.url+'">Official info</a>':'')+'<button onclick="save('+i+')">'+ico('save',state.saved.includes(i))+(state.saved.includes(i)?'Saved':'Save')+'</button><button onclick="toggle('+i+')">'+(state.done.includes(i)?'✓ Visited':'Mark visited')+'</button></div>'+suggestions(s,near,j))}
 </script><script>tasks.push(['El fotógrafo del grupo',null,1,'Take one photo each that could replace the group chat icon. Recreate the couch pose with two pastries or use a ridiculous store display. Vote for someone else. A tie goes to the worst crop.',4],['Is it actually close?',null,1,'Pick the next stop. Each person guesses the walking time before anyone opens directions. Closest to the Google Maps walking estimate wins. The person who said “cerquita” has to go first.',3],['The Burlington allegations',null,5,'Find one outfit your brother would wear. Hide the price, then have the other two guess it. Rotate once each. Smallest total error wins. No purchase needed.',4])
 function challengeList(){C.innerHTML=playNav()+'<div class="bar"><h2>Sibling challenges</h2><button class="gold" onclick="challenge(Math.floor(Math.random()*tasks.length))">'+ico('dice')+'Draw a challenge</button></div><p>Loser has to explain the rules to Mom. Pick a game and record who won.</p><br><div id="grid">'+tasks.map(([n,i,k,r,v],j)=>'<article onclick="challenge('+j+')"><canvas></canvas><span class="badge">'+v+' PTS</span><section><h3><button style="all:inherit;cursor:pointer">'+n+'</button></h3><div class="sub">'+(i===null?'Play anywhere':spots[i].name)+' · '+state.log.filter(x=>x.j===j).length+' played</div><p>'+r+'</p></section></article>').join('')+'</div>';document.querySelectorAll('article canvas').forEach((c,j)=>paint(c,tasks[j][2]))}
 function challenge(j){let [n,i,k,r,v]=tasks[j];modal('<small>'+v+' POINTS</small><h2>'+n+'</h2><p>'+r+'</p>'+(i===null?'':'<button onclick="detail('+i+')">'+ico('pin')+spots[i].name+'</button>')+'<div class="panel"><h3>Who scored?</h3><p class="sub">Select one or more players. Each gets '+v+' points.</p><div class="wrap">'+state.names.map((x,p)=>'<button data-p="'+p+'" aria-pressed="false" onclick="this.setAttribute(\'aria-pressed\',this.classList.toggle(\'selected\'))">'+esc(x)+'</button>').join('')+'</div><br><button class="gold" onclick="award('+j+')">Record round</button><p id="warn"></p></div>')}
@@ -633,83 +644,148 @@ function pending(){return Object.keys(localStorage).filter(k=>k.startsWith(bucke
 function queue(data){let entry={...data,id:randomHex(16),at:Date.now()};localStorage.setItem(bucket()+'out.'+entry.id,JSON.stringify(entry))}
 let ideas=[],ideaDraft=null,compose=null
 const localIdeas='ny26.ideas.v1',idOK=v=>typeof v==='string'&&/^[a-f0-9]{32}$/.test(v)
+const spotURL='https://script.google.com/macros/s/AKfycbwWMfM15UCQFRlgoVI4cMnBTVRYoHG5pHdhCwzAPtbLLapbVERB0joO0n9HwbUAMUYB/exec'
+let sharedSpots=[],posting=false,readBusy=false,sequence=0,spotStatus='Checking the shared list…',feedback='',loadingSpots=true
 function cleanIdea(x){
- const cut=(s,n)=>typeof s==='string'?Array.from(s.trim()).slice(0,n).join(''):''
- return {name:cut(x?.name,60),where:cut(x?.where,70),why:cut(x?.why,90),by:cut(x?.by,18)}
+ const cut=(v,n)=>typeof v==='string'?v.trim().slice(0,n).replace(/[\uD800-\uDBFF]$/,''):''
+ return {name:cut(x?.name,100),where:cut(x?.where,250),why:cut(x?.why,160),by:cut(x?.by,24)}
 }
-function ideaKey(x){return [x.name,x.where].map(s=>s.toLowerCase().trim()).join('|')}
+function ideaKey(x){return JSON.stringify([x.name,x.where]).normalize('NFKC').toLowerCase().replace(/\s+/g,' ')}
 function drafts(){try{return JSON.parse(localStorage.getItem(localIdeas)||'[]').filter(x=>idOK(x.id)).map(x=>({...cleanIdea(x),id:x.id}))}catch{return []}}
+function ownKey(id){return 'ny26.owner.'+id}
+function mapLink(v){
+ try{const u=new URL(v)
+ if(u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(
+ u.host==='maps.app.goo.gl'||u.host==='maps.google.com'||u.host==='maps.apple.com'||(u.host==='goo.gl'&&u.pathname.startsWith('/maps/'))||(['google.com','www.google.com'].includes(u.host)&&/^\/maps(\/|$)/.test(u.pathname))))return u.href
+ }catch{}
+ return ''
+}
+function publicCard(x,scope='public'){
+ const local=scope==='draft',pub=scope==='public',id=x.id
+ const s=spots.find(s=>s.name===x.name&&s.addr===x.where),link=mapLink(x.where)
+ const url=link||'https://www.google.com/maps/search/?api=1&query='+(s?maps(s):encodeURIComponent([x.name,x.where,'New York, NY'].filter(Boolean).join(', ')))
+ const canRemove=!pub||localStorage.getItem(ownKey(id))
+ const action=(fn,label,cls='')=>'<button class="'+cls+'" data-id="'+id+'" data-scope="'+scope+'" onclick="'+fn+'(this)">'+label+'</button>'
+ return '<div class="ideaCard"><b>'+esc(x.name)+'</b><div class="sub">'+esc([link?'Map link':x.where,x.by?'by '+x.by:'',pub&&canRemove?'Added by you':''].filter(Boolean).join(' · '))+'</div>'+(x.why?'<p>'+esc(x.why)+'</p>':'')+'<div class="wrap">'+(local?action('reviewSpot','Review & add','gold'):'')+'<a href="'+esc(url)+'" target="_blank" rel="noreferrer">Maps ↗</a>'+(s?'<button onclick="detail('+s.id+')">Details</button>':'')+(canRemove?action('confirmSpotRemoval',local?'Discard':'Remove','flat'):'')+'</div></div>'
+}
+function reviewSpot(b){editIdea(b.dataset.id)}
+function confirmSpotRemoval(b){
+ if(posting)return
+ const {id,scope}=b.dataset
+ const x=(scope==='public'?sharedSpots:scope==='draft'?drafts():ideas).find(a=>a.id===id)
+ if(!x)return
+ modal('<h2>Remove '+esc(x.name)+'?</h2><p>'+(scope==='public'?'This removes it from the public list for everyone.':scope==='draft'?'Only this draft will be removed from this device.':'This removes the private suggestion from the team.')+'</p><div class="wrap"><button onclick="D.close()">Cancel</button><button class="gold" data-scope="'+scope+'" data-id="'+id+'" onclick="removeSpot(this)">Remove spot</button></div>')
+}
+async function removeSpot(b){
+ if(posting)return
+ const {id,scope}=b.dataset
+ D.close()
+ if(scope==='draft'){deleteDraft(id);if(ideaDraft===id)clearComposer();updateIdeas();return}
+ if(scope==='private'){queue({kind:'dropIdea',target:id});applyEvents();syncTeam();return}
+ const token=localStorage.getItem(ownKey(id))
+ if(!token)return
+ posting=true;setFeedback('Removing…')
+ try{await spotRequest({op:'remove',id,token});localStorage.removeItem(ownKey(id));setFeedback('Removed from the shared list.')}
+ catch{setFeedback('Removal not confirmed. Refresh the list and try again.')}
+ finally{posting=false;updateIdeas()}
+}
+function deleteDraft(id){localStorage.setItem(localIdeas,JSON.stringify(drafts().filter(x=>x.id!==id)))}
+function setFeedback(msg){feedback=msg;let el=$('#ideaFeedback');if(el)el.textContent=msg}
 function updateIdeas(){
- let feed=$('#ideaFeed')
- if(feed)feed.innerHTML=ideaFeed()
- let n=$('#ideaCount')
- if(n)n.textContent=team?'Group ideas · '+ideas.length:'My drafts · '+drafts().length
+ const feed=$('#ideaFeed'),mine=drafts()
+ if(feed){
+ $('#ideaCount').textContent='Shared spots · '+sharedSpots.length
+ $('#publicStatus').textContent=spotStatus
+ feed.innerHTML=sharedSpots.map(x=>publicCard(x)).join('')||'<p class="sub">'+(loadingSpots?'Loading spots…':spotStatus.startsWith('Updated')?'Be the first to add a spot.':'Check your connection and tap Refresh.')+'</p>'
+ $('#draftBox').innerHTML=mine.length?'<h3>Your drafts · '+mine.length+'</h3><p class="sub">Only on this device. Review before publishing.</p>'+mine.map(x=>publicCard(x,'draft')).join(''):''
+ $('#privateBox').innerHTML=team&&ideas.length?'<h3>Private team suggestions</h3><p class="sub">These older ideas are still private.</p>'+ideas.map(x=>publicCard(x,'private')).join(''):''
+ $('#ideaFeedback').textContent=feedback
+ const add=$('#publishSpot')
+ add.disabled=posting
+ add.textContent=posting?'Please wait…':'Add spot'
+ $('#ideaForm').querySelector('fieldset').disabled=posting
+ }
+ showShared()
 }
-function ideaCard(x,local){
- const id=x.id,s=spots.find(s=>s.name===x.name&&s.addr===x.where),query=s?maps(s):encodeURIComponent([x.name,x.where,'New York, NY'].filter(Boolean).join(', '))
- const pendingHere=!local&&pending().some(o=>o.id===id)
- return '<div class="ideaCard"><b>'+esc(x.name)+'</b><div class="sub">'+esc([x.where,x.by?'by '+x.by:'',pendingHere?'Waiting to sync':''].filter(Boolean).join(' · '))+'</div>'+(x.why?'<p>'+esc(x.why)+'</p>':'')+'<div class="wrap">'+(local?'<button class="gold" onclick="'+(team?'editIdea':'sendIdea')+'(this.dataset.id)" data-id="'+id+'">'+(team?'Review & post':'Share')+'</button>':'')+'<a href="https://www.google.com/maps/search/?api=1&query='+query+'" target="_blank" rel="noreferrer">Maps ↗</a>'+(s?'<button onclick="detail('+s.id+')">Details</button>':'')+(local&&!team?'<button data-id="'+id+'" onclick="editIdea(this.dataset.id)">Edit</button>':'')+'<button class="flat" data-id="'+id+'" onclick="removeIdea(this.dataset.id,'+local+')">Remove</button></div></div>'
+function showShared(){
+ let box=$('#exploreAdded')
+ if(!box)return
+ let rows=sharedSpots.filter(x=>clean(q).trim().split(/\s+/).every(w=>clean([x.name,x.where,x.why,x.by].join(' ')).includes(w)))
+ box.innerHTML=!rows.length||tab!==0||cat||area||inside||only||pos?'':'<div class="spotstrip"><div class="bar"><b>Added by the group · '+rows.length+'</b><button onclick="go(7)">All spots →</button></div><div class="spotrow">'+rows.map(x=>publicCard(x)).join('')+'</div></div>'
 }
-function ideaFeed(){
- let mine=drafts()
- return (team?(ideas.length?ideas.map(x=>ideaCard(x,false)).join(''):'<p class="sub">No group ideas here yet. Who’s picking lunch?</p>'):'')+(mine.length?(team?'<h3>Only on this phone</h3>':'')+mine.map(x=>ideaCard(x,true)).join(''):team?'':'<p class="sub">No drafts yet. You can also open a stop in Explore and tap + Add idea.</p>')
+async function spotRequest(payload){
+ const rev=++sequence,controller=new AbortController(),alarm=setTimeout(()=>controller.abort(),22000)
+ try{
+ const response=await fetch(spotURL,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify(payload),signal:controller.signal})
+ const data=await response.json()
+ if(data.error)throw Error(data.error)
+ if(!response.ok||data.version!==1||!Array.isArray(data.rows)||!data.rows.every(x=>x&&idOK(x.id)&&typeof x.name==='string'))throw Error('response')
+ const rows=data.rows.map(x=>({...cleanIdea(x),id:x.id}))
+ if(payload.op==='add'&&!rows.some(x=>x.id===payload.id))throw Error('missing')
+ if(rev===sequence){sharedSpots=rows;spotStatus='Updated '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});loadingSpots=false;updateIdeas()}
+ return rows
+ }finally{clearTimeout(alarm)}
 }
-function ideaList(){go(7)}
+async function loadSpots(){
+ if(readBusy||posting)return
+ readBusy=true;let rev=sequence+1
+ let statusNode=$('#publicStatus');if(statusNode)statusNode.textContent='Refreshing…'
+ try{await spotRequest({op:'list'})}
+ catch{if(rev===sequence){spotStatus='Couldn’t refresh · check connection';loadingSpots=false;updateIdeas()}}
+ finally{readBusy=false}
+}
 function editIdea(id,seed){
+ if(posting){go(7);return}
  if(seed||id){compose=cleanIdea(seed||drafts().find(o=>o.id===id));ideaDraft=id||null}
- go(7)
+ feedback='';go(7)
  if(!compose?.name)$('#placeName').focus()
 }
 function ideaPage(){
  let x=cleanIdea(compose)
- let field=(k,l,n,p)=>'<label>'+l+'<input autocomplete="off" name="'+k+'" maxlength="'+n+'" placeholder="'+p+'" value="'+esc(x[k])+'" '+(k==='name'?'id="placeName" required enterkeyhint="done"':'')+'></label>'
- let intro=team?'Everyone on the team can see this.':'Share a link in WhatsApp or keep a draft on this phone.'
- C.innerHTML='<div class="bar"><h2>Ideas</h2><button class="flat" onclick="howTo()">Ayuda</button></div><div class="ideaLayout"><div><form id="ideaForm" class="panel" oninput="rememberIdea(event)" onsubmit="postIdea(event)"><h3>'+(ideaDraft&&!team?'Edit draft':'¿A dónde vamos?')+'</h3><p class="sub">'+intro+'</p>'+field('name','Place or activity',60,'Try Kora, an arcade, a new café…')+'<div id="matchIdeas"></div><details '+(x.where||x.by||x.why?'open':'')+'><summary>Add details · optional</summary>'+field('where','Neighborhood or address',70,'Sunnyside, Queens')+field('why','Why go?',90,'el donut de leche flan')+field('by','Nickname',18,'Who’s suggesting it?')+'</details><div id="ideaError" role="alert"></div><div class="wrap"><button class="gold" type="submit" value="share">'+(team?'Post to group':'Share idea ↗')+'</button>'+(!team?'<button type="submit" value="draft">Save draft</button>':'')+'<button class="flat" id="clearIdea" type="button" onclick="clearComposer()" '+(compose?'':'hidden')+'>Clear</button></div></form><div id="ideaFeedback" role="status"></div>'+(team?'<div class="teamTools"><div class="sub" id="ideaStatus" role="status">'+esc(statusText)+'</div><button onclick="syncTeam()">Sync now</button><button onclick="copyTeam(this)">Copy team link</button><p class="sub">Keep this link private. Anyone with it can change ideas and scores.</p></div>':'<details class="teamTools"><summary>Join the shared list</summary><p>Open the private link from your group chat and tap <b>Join team</b>. On a connected phone, go to Ideas → Copy team link.</p><p class="sub">The public link keeps drafts on this phone. Joining lets you choose which drafts to post.</p></details>')+'</div><div class="panel" id="ideaBox"><h3 id="ideaCount"></h3><div id="ideaFeed"></div></div></div>'
+ let field=(k,l,n,p)=>'<label>'+l+'<input autocomplete="off" name="'+k+'" maxlength="'+n+'" placeholder="'+p+'" value="'+esc(x[k])+'" '+(k==='name'?'id="placeName" required enterkeyhint="next"':'')+'></label>'
+ C.innerHTML='<div class="bar"><h2>Spots</h2><button class="flat" onclick="howTo()">Ayuda</button></div><div class="ideaLayout"><div><form id="ideaForm" class="panel" oninput="rememberIdea(event)" onsubmit="postIdea(event)"><fieldset><h3>'+(ideaDraft?'Review your draft':'¿A dónde vamos?')+'</h3><p class="sub">Anyone with the site link can see what you add. Use public places only.</p>'+field('name','Place or activity',100,'Name a spot, e.g. Kora')+'<div id="matchIdeas"></div>'+field('where','Address or Maps link · optional',250,'Street, neighborhood or map link')+'<details '+(x.by||x.why?'open':'')+'><summary>Add a note or nickname</summary>'+field('why','Why go?',160,'el donut de leche flan')+field('by','Nickname',24,'Optional')+'</details><div id="ideaError" role="alert"></div><div class="wrap"><button class="gold" id="publishSpot" type="submit">Add spot</button><button class="flat" id="clearIdea" type="button" onclick="clearComposer()" '+(compose?'':'hidden')+'>Clear</button></div></fieldset><div id="ideaFeedback" role="status"></div></form><div id="draftBox"></div></div><div class="panel" id="ideaBox"><div class="bar"><h3 id="ideaCount"></h3><button type="button" onclick="loadSpots()">Refresh</button></div><div class="sub" id="publicStatus"></div><div id="ideaFeed"></div><div id="privateBox"></div></div></div>'
  updateIdeas()
+ if(!posting)loadSpots()
 }
-function clearComposer(){compose=null;ideaDraft=null;ideaPage()}
+function clearComposer(){compose=null;ideaDraft=null;feedback='';ideaPage()}
 function rememberIdea(e){
- const f=$('#ideaForm');if(e.target.name==='name'&&compose&&spots.some(s=>s.name===compose.name&&s.addr===compose.where))f.elements.where.value='';compose=Object.fromEntries(new FormData(f));$('#ideaError').textContent='';$('#clearIdea').hidden=false
- if(e.target.name!=='name'){if(e.target.name==='where')$('#matchIdeas').innerHTML='';return}
+ const f=$('#ideaForm')
+ if(e.target.name==='name'&&compose&&spots.some(s=>s.name===compose.name&&s.addr===compose.where))f.elements.where.value=''
+ compose=Object.fromEntries(new FormData(f));$('#ideaError').textContent='';$('#clearIdea').hidden=false;setFeedback('')
+ if(e.target.name!=='name')return
  let word=clean(compose.name.trim())
  $('#matchIdeas').innerHTML=word.length<2?'':spots.filter(s=>clean(s.name).includes(word)).slice(0,3).map(s=>'<button type="button" onclick="fillIdea('+s.id+')">'+ico('pin')+'<span>'+esc(s.name)+' · '+esc(s.area)+'</span></button>').join('')
 }
 function fillIdea(i){
  const f=$('#ideaForm'),s=spots[i]
  f.elements.name.value=s.name;f.elements.where.value=s.addr
- compose=Object.fromEntries(new FormData(f));$('#matchIdeas').innerHTML='<div class="sub">'+esc(s.addr)+'</div>'
+ compose=Object.fromEntries(new FormData(f));$('#matchIdeas').innerHTML=''
 }
-function postIdea(e){
- e.preventDefault()
+async function postIdea(e){
+ e.preventDefault();if(posting)return
  let x=cleanIdea(Object.fromEntries(new FormData(e.target)))
  const err=t=>$('#ideaError').textContent=t
- if(!x.name)return err('Add a place or activity first.')
- let mine=drafts().filter(a=>a.id!==ideaDraft),dup=(team?ideas:mine).find(a=>ideaKey(a)===ideaKey(x))
- if(dup){if(!team&&e.submitter?.value==='share'&&x.why===dup.why&&x.by===dup.by){sendIdea(dup.id);return}err('Already in your list. Check the existing idea below.');return}
- let id=ideaDraft||randomHex(16),share=!team&&e.submitter?.value==='share'
- if(team){
- if(new TextEncoder().encode(JSON.stringify(x)).length>430)return err('Shorten the note a little, please.')
- queue({kind:'idea',...x});applyEvents();status('Saved here · sync pending')
- }else mine.unshift({...x,id})
- localStorage.setItem(localIdeas,JSON.stringify(mine));clearComposer()
- $('#ideaFeedback').textContent=team?'Added to your list. Check sync status below.':'Draft saved on this phone.'
- if(team)syncTeam()
- if(share)sendIdea(id)
+ if(!x.name)return err('Enter a place or activity.')
+ if(/#(?:team|setup)=/i.test(JSON.stringify(x)))return err('Keep private invite links out of the public list.')
+ if(/^https?:/i.test(x.name))return err('Enter the place name above and paste its Maps link in the address field.')
+ if(/^https?:/i.test(x.where)&&!mapLink(x.where))return err('Use a Google Maps or Apple Maps link, or type an address.')
+ const dup=sharedSpots.find(a=>ideaKey(a)===ideaKey(x))
+ if(dup&&dup.id!==ideaDraft)return err('Already on the shared list. No need to add it again.')
+ let id=ideaDraft||randomHex(16),token=localStorage.getItem(ownKey(id))||randomHex(32)
+ try{
+ localStorage.setItem(ownKey(id),token)
+ localStorage.setItem(localIdeas,JSON.stringify([{...x,id},...drafts().filter(d=>d.id!==id)]))
+ }catch{return err('Storage unavailable. Open this page in your phone browser and allow site storage.')}
+ ideaDraft=id;compose=x;posting=true;setFeedback('Adding to the shared list…');updateIdeas()
+ try{
+ const rows=await spotRequest({op:'add',id,token,...x})
+ const saved=rows.find(a=>a.id===id)
+ if(JSON.stringify(cleanIdea(saved))!==JSON.stringify(x)){let newID=randomHex(16);localStorage.setItem(localIdeas,JSON.stringify(drafts().map(a=>a.id===id?{...x,id:newID}:a)));ideaDraft=newID;setFeedback('Your earlier version is already on the list. Review your changes below.');return}
+ deleteDraft(id);clearComposer();setFeedback('✓ '+x.name+' added. Everyone with the link can see it.')
+ }catch(error){
+ setFeedback(({duplicate:'Already on the shared list. Your draft is still here.',full:'List full. Your draft is saved here.',invalid:'Check your entry. Your draft is saved here.'})[error.message]||'Couldn’t confirm. Your draft is saved here. Tap Add spot to retry.')
+ }finally{posting=false;updateIdeas();if(ideaDraft)loadSpots()}
 }
-function removeIdea(id,local){
- if(!idOK(id)||(!local&&!team))return
- if(!confirm(local?'Remove this draft from this phone?':'Remove this suggestion for everyone?'))return
- if(local){localStorage.setItem(localIdeas,JSON.stringify(drafts().filter(x=>x.id!==id)));if(ideaDraft===id)clearComposer()}
- else{queue({kind:'dropIdea',target:id});applyEvents();status('Removal pending');syncTeam()}
- updateIdeas()
-}
-async function sendIdea(id){
- const x=drafts().find(o=>o.id===id);if(!x)return
- const url=location.origin+location.pathname+'#idea='+encodeURIComponent(JSON.stringify(cleanIdea(x)))
- if(navigator.share)try{await navigator.share({title:'NYC Sidequests',text:'NYC · '+x.name,url});return}catch(e){if(e.name==='AbortError')return}
- modal('<h2>Share idea</h2><p>Send this link in WhatsApp. It includes the idea and any details you entered.</p><textarea readonly onclick="this.select()">'+esc(url)+'</textarea><div class="wrap"><button class="gold" onclick="copyIdea(this)">Copy link</button><a href="https://wa.me/?text='+encodeURIComponent(x.name+' · '+url)+'" target="_blank" rel="noreferrer">WhatsApp ↗</a><button onclick="D.close()">Done</button></div>')
-}
-async function copyIdea(b){let t=D.querySelector('textarea');try{await navigator.clipboard.writeText(t.value);b.textContent='Copied ✓'}catch{t.select();b.textContent='Select and copy above'}}
 function receiveIdea(){
  if(location.hash==='#add'){history.replaceState(null,'','#ideas');editIdea();return}
  if(!location.hash.startsWith('#idea='))return
@@ -719,7 +795,7 @@ function receiveIdea(){
 window.addEventListener('hashchange',receiveIdea)
 
 function suggestStop(i){const s=spots[i];editIdea(null,{name:s.name,where:s.addr})}
-function howTo(){modal('<h2>¿Qué hacemos hoy?</h2><p><b>Explore · Food · Gear</b><br>Busca planes, comida o tiendas. Toca una foto para ver detalles y cómo llegar. El marcador guarda favoritos solo en tu teléfono.</p><p><b>Map</b><br>Muestra los lugares de tu búsqueda. Toca Near me para ordenar por distancia.</p><p><b>Ideas</b><br>Escribe el nombre. '+(team?'Toca Post to group y espera a que diga Synced.':'Toca Share idea para mandarlo por WhatsApp o Save draft para guardarlo. Abre el enlace privado y toca Join team para ver las ideas de todos.')+'</p><p><b>Play → Scores</b><br>Elijan un reto y anoten quién ganó.</p><button class="gold" onclick="editIdea()">+ Añadir idea</button>')}
+function howTo(){modal('<h2>¿Qué hacemos hoy?</h2><p><b>Explore · Food · Gear</b><br>Busca planes, comida o tiendas. Toca una foto para ver detalles y cómo llegar. El marcador guarda favoritos solo en tu teléfono.</p><p><b>Map</b><br>Muestra los lugares de tu búsqueda. Toca Near me para ordenar por distancia.</p><p><b>Spots</b><br>Escribe el nombre del lugar y toca Add spot. Todos los que tengan el enlace lo verán. Si tienes un borrador, toca Review &amp; add y después Add spot.</p><p><b>Play → Scores</b><br>Elijan un reto y anoten quién ganó.</p><button class="gold" onclick="editIdea()">+ Añadir idea</button>')}
 function applyEvents(){
  const picks=new Map()
  const seen=new Set(),names=defaults.slice(),log=new Map()
@@ -736,8 +812,8 @@ function applyEvents(){
 }
 function status(s){statusText=s;let h=$('#ideaStatus');if(h)h.textContent=s;let b=$('#syncLabel');if(b)b.textContent=s;let e=$('#teamFlag');if(e)e.textContent=s}
 function scorePanel(){
- if(!team)return '<div class="panel"><b>On this device</b><p>Open your private team link to sync scores and ideas across phones. Your bookmarks and visits always stay local.</p></div>'
- return '<div class="panel"><small>SHARED SCORES & IDEAS</small><p id="syncLabel" role="status">'+esc(statusText)+'</p><div class="wrap"><button class="gold" onclick="copyTeam()">Copy team link</button><button onclick="syncTeam()">Sync now</button></div><p class="sub">Keep a copy of the link. Anyone with it can read and edit names, rounds and ideas. Bookmarks and visits stay on each device.</p></div>'
+ if(!team)return '<div class="panel"><b>On this device</b><p>Use the private team link for scores. Anyone can add a public spot. Your bookmarks and visits always stay local.</p></div>'
+ return '<div class="panel"><small>SHARED SCORES</small><p id="syncLabel" role="status">'+esc(statusText)+'</p><div class="wrap"><button class="gold" onclick="copyTeam()">Copy team link</button><button onclick="syncTeam()">Sync now</button></div><p class="sub">Keep a copy of the link. Anyone with it can read and edit names, rounds and ideas. Bookmarks and visits stay on each device.</p></div>'
 }
 async function copyTeam(b){
  let link=location.origin+location.pathname+'#team='+team
@@ -757,6 +833,11 @@ async function syncTeam(){
  let [deployment,key]=team.split('.'),raw=Uint8Array.from(key.match(/../g),c=>parseInt(c,16))
  let auth=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),x=>x.toString(16).padStart(2,'0')).join('')
  let secret=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['encrypt','decrypt']), enc=new TextEncoder()
+ for(const x of pending()){
+ if(x.kind==='idea'&&enc.encode(JSON.stringify(x)).length>362){
+ if(!drafts().some(d=>d.id===x.id))localStorage.setItem(localIdeas,JSON.stringify([{...cleanIdea(x),id:x.id},...drafts()]))
+ localStorage.removeItem(bucket()+'out.'+x.id);applyEvents()
+ }}
  const batch=pending().slice(0,20),add=[]
  for(let x of batch){let iv=crypto.getRandomValues(new Uint8Array(12)),encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(x.id)},secret,enc.encode(JSON.stringify(x)));add.push(x.id+':'+btoa(String.fromCharCode(...iv,...new Uint8Array(encrypted))))}
  let init=!!localStorage.getItem(bucket()+'init')
@@ -796,7 +877,7 @@ function readTeam(){
  if(m[1]==='setup'&&/^[\w-]{40,200}$/.test(m[2])){queuedSetup=m[2];invite=null}
  else if(m[1]==='team'&&teamFormat.test(m[2])){invite=m[2];queuedSetup=null}
  else return note('Incomplete team link')
- modal('<small>NYC SIDEQUESTS</small><h2>'+(queuedSetup?'Create shared board':'Join shared board')+'</h2><p>'+(queuedSetup?'Copy this device’s existing rounds and player names to your new encrypted board.':'Shared ideas, names and scores will appear here. Review your drafts in Ideas to post them. Your previous local scores stay separate.')+'</p><p>Everyone with the private link can edit results and suggestions. Bookmarks and visits stay local.</p><button class="gold" onclick="joinBoard()">'+(queuedSetup?'Create board':'Join team')+'</button>')
+ modal('<small>NYC SIDEQUESTS</small><h2>'+(queuedSetup?'Create shared board':'Join shared board')+'</h2><p>'+(queuedSetup?'Copy this device’s existing rounds and player names to your new encrypted board.':'Your team names, scores and past private ideas will appear here. New spots are public. Your previous local scores stay separate.')+'</p><p>Everyone with the private link can edit results and suggestions. Bookmarks and visits stay local.</p><button class="gold" onclick="joinBoard()">'+(queuedSetup?'Create board':'Join team')+'</button>')
 }
 if(team){
  confirmed=JSON.parse(localStorage.getItem(bucket()+'cache')||'[]');applyEvents()
@@ -811,7 +892,12 @@ window.addEventListener('hashchange',readTeam)
 
 window.addEventListener('scroll',()=>{$('#jumpUp').hidden=window.scrollY<730},{passive:true})
 window.addEventListener('hashchange',quickTab)
-render();readTeam();updateIdeas();receiveIdea();if(document.readyState==='loading')window.addEventListener('DOMContentLoaded',quickTab);else quickTab();forecast();setInterval(forecast,1800000)
+render();readTeam();updateIdeas();receiveIdea();
+loadSpots()
+setInterval(()=>{if(!document.hidden&&(tab===0||tab===7))loadSpots()},30000)
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadSpots()})
+window.addEventListener('online',loadSpots)
+if(document.readyState==='loading')window.addEventListener('DOMContentLoaded',quickTab);else quickTab();forecast();setInterval(forecast,1800000)
 
 if(typeof location!=='undefined'){shared();window.addEventListener('hashchange',shared)}</script></body></html>
 
